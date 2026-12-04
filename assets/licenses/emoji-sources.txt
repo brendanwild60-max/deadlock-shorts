@@ -1,0 +1,18 @@
+Emoji images in assets/reactions/emoji, from Google Noto Emoji (https://github.com/googlefonts/noto-emoji), 2D/png/512. Per the project's README, "tools and most image resources are under the Apache license, version 2.0" (noto-emoji-LICENSE-Apache-2.0.txt); the fonts are under the SIL Open Font License 1.1. Downloaded 2026-12-03.
+
+reactions/emoji/skull.png	U+1F480	512,512	19 KB
+reactions/emoji/tears-of-joy.png	U+1F602	512,512	37 KB
+reactions/emoji/rofl.png	U+1F923	512,512	40 KB
+reactions/emoji/crying.png	U+1F62D	512,512	35 KB
+reactions/emoji/fire.png	U+1F525	512,512	34 KB
+reactions/emoji/clown.png	U+1F921	512,512	69 KB
+reactions/emoji/flushed.png	U+1F633	512,512	56 KB
+reactions/emoji/100.png	U+1F4AF	512,512	14 KB
+reactions/emoji/goat.png	U+1F410	512,512	16 KB
+reactions/emoji/brain.png	U+1F9E0	512,512	24 KB
+reactions/emoji/grimace.png	U+1F62C	512,512	32 KB
+reactions/emoji/salute.png	U+1FAE1	512,512	43 KB
+reactions/emoji/eyes.png	U+1F440	512,512	15 KB
+reactions/emoji/huff.png	U+1F624	512,512	36 KB
+reactions/emoji/moai.png	U+1F5FF	512,512	21 KB
+reactions/emoji/pray.png	U+1F64F	512,512	16 KB

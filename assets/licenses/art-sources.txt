@@ -1,0 +1,5 @@
+Public-domain artworks in assets/reactions/art, each checked at its original source on 2026-12-03 (the Met's collection API says isPublicDomain: true; Wikimedia Commons says license: Public domain).
+
+reactions/art/laughing-man.jpg	"Laughing Man in a Gorget", Jan Georg (Joris) van Vliet, 1625–40, The Metropolitan Museum of Art, object 394177	Public domain (The Met Open Access, CC0)	526,624	100 KB	for laughs	source page: https://www.metmuseum.org/art/collection/search/394177
+reactions/art/the-scream.jpg	Edvard Munch, The Scream, 1893, National Gallery of Norway	Public domain (Wikimedia Commons)	1920,2383	1549 KB	for panic	source page: https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg
+reactions/art/vanitas-skull.jpg	Adriaen Coorte, Vanitas Still Life with Skull and Hourglass (c. 1680s)	Public domain (Wikimedia Commons)	1920,2386	1443 KB	for deaths	source page: https://commons.wikimedia.org/wiki/File:Adriaen_Coorte_-_Vanitas_Still_Life_with_skull_and_hourglass.jpg

@@ -1,0 +1,10 @@
+__pycache__/
+*.mkv
+*.mp4
+*.wav
+full games/
+EDITED-fullgames/
+clips/
+work/
+assets/*
+!assets/licenses/

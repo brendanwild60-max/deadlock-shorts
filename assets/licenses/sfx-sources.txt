@@ -1,0 +1,24 @@
+Sound effects in assets/sfx, all from Mixkit (https://mixkit.co), Mixkit Sound Effects Free License (see mixkit-sound-effects-free-license.txt). Downloaded 2026-12-03.
+
+whoosh/1490-fast-whoosh-transition.mp3	Mixkit #1490 "Fast whoosh transition"	56 KB	mp3, 1.756712
+whoosh/1492-cinematic-whoosh-fast-transition.mp3	Mixkit #1492 "Cinematic whoosh fast transition"	43 KB	mp3, 1.334127
+whoosh/1489-air-woosh.mp3	Mixkit #1489 "Air woosh"	70 KB	mp3, 2.320658
+kill/2155-impact-of-a-strong-punch.mp3	Mixkit #2155 "Impact of a strong punch"	35 KB	mp3, 1.685964
+kill/2299-short-bass-hit.mp3	Mixkit #2299 "Short bass hit"	35 KB	mp3, 1.100499
+kill/2303-futuristic-bass-hit.mp3	Mixkit #2303 "Futuristic bass hit"	71 KB	mp3, 2.750000
+multikill/788-big-cinematic-impact.mp3	Mixkit #788 "Big cinematic impact"	220 KB	mp3, 7.929229
+multikill/2903-movie-whoosh-impact-presentation.mp3	Mixkit #2903 "Movie whoosh impact presentation"	108 KB	mp3, 3.527438
+multikill/600-achievement-bell.mp3	Mixkit #600 "Achievement bell"	60 KB	mp3, 2.400000
+objective/2782-epic-impact-afar-explosion.mp3	Mixkit #2782 "Epic impact afar explosion"	145 KB	mp3, 4.531769
+objective/1693-shatter-shot-explosion.mp3	Mixkit #1693 "Shatter shot explosion"	93 KB	mp3, 2.949546
+objective/1694-short-explosion.mp3	Mixkit #1694 "Short explosion"	40 KB	mp3, 1.255057
+fail/744-trombone-disappoint.mp3	Mixkit #744 "Trombone disappoint"	85 KB	mp3, 2.650590
+fail/473-cartoon-failure-piano.mp3	Mixkit #473 "Cartoon failure piano"	76 KB	mp3, 2.310000
+fail/2876-funny-fail-low-tone.mp3	Mixkit #2876 "Funny fail low tone"	49 KB	mp3, 1.515215
+fail/948-wrong-answer-bass-buzzer.mp3	Mixkit #948 "Wrong answer bass buzzer"	91 KB	mp3, 2.549456
+fail/2886-funny-clown-horn-sounds.mp3	Mixkit #2886 "Funny clown horn sounds"	30 KB	mp3, 2.480249
+funny/424-crowd-laugh.mp3	Mixkit #424 "Crowd laugh"	124 KB	mp3, 4.124989
+funny/2882-cartoon-laugh-voice.mp3	Mixkit #2882 "Cartoon laugh voice"	68 KB	mp3, 2.077959
+funny/2894-boing-hit-sound.mp3	Mixkit #2894 "Boing hit sound"	40 KB	mp3, 1.240998
+win/462-huge-crowd-cheering-victory.mp3	Mixkit #462 "Huge crowd cheering victory"	303 KB	mp3, 10.059002
+win/2059-game-level-completed.mp3	Mixkit #2059 "Game level completed"	108 KB	mp3, 3.542245
